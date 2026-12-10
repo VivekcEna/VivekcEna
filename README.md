@@ -68,7 +68,7 @@ A React learning project exploring reusable components and configurable product 
 
 ### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=VivekcEna&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=VivekcEna&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata" alt="GitHub contribution streak" />
 
 ---
 
